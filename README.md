@@ -9,7 +9,7 @@
 
 - 👯 I’m looking to collaborate on **Geospatial projects**
 
-- 👨‍💻 All of my projects are available at [github.com/Sneha-goyal23]my account.
+- 👨‍💻 All of my projects are available at my account.
 
 - 💬 Ask me about **GIS workflows | AHP & suitability modeling | Spatial data analysis**
 
